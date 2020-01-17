@@ -12,7 +12,7 @@ Implements Node_data which This interface represents the set of operations appli
 
 Implemented Functions:
 
-*public int getKey() - Return the key (id) associated with this node.
+* public int getKey() - Return the key (id) associated with this node.
 *public Point3D getLocation()- Return the location (if applicable) of this node, if none return null.
 *public void setLocation(Point3D p) - gets a Point3d and Allows changing this node's location.
 *public double getWeight() - Return the weight associated with this node.
