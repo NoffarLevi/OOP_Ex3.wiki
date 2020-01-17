@@ -12,17 +12,17 @@ Implements Node_data which This interface represents the set of operations appli
 
 Implemented Functions:
 
-public int getKey() - Return the key (id) associated with this node.
-public Point3D getLocation()- Return the location (if applicable) of this node, if none return null.
-public void setLocation(Point3D p) - gets a Point3d and Allows changing this node's location.
-public double getWeight() - Return the weight associated with this node.
-public void setWeight(double w) - given a double number sets this node's weight (changeable)
-public String getInfo() - return the remark (meta data) associated with this node.
-public void setInfo(String s) - given a String sets this node's info (changeable)
-public int getTag() - Temporal data (in our example an Integer value )which is used by algorithms
-public void setTag(int t) - Allows setting the "tag" value for temporal marking of a node
-public boolean equals(Object o) - given an object, if its an instance of node_data, checks if it has the same key value as this node
-public String toString() - return String of Node key and its Info
+-public int getKey() - Return the key (id) associated with this node.
+-public Point3D getLocation()- Return the location (if applicable) of this node, if none return null.
+-public void setLocation(Point3D p) - gets a Point3d and Allows changing this node's location.
+-public double getWeight() - Return the weight associated with this node.
+-public void setWeight(double w) - given a double number sets this node's weight (changeable)
+-public String getInfo() - return the remark (meta data) associated with this node.
+-public void setInfo(String s) - given a String sets this node's info (changeable)
+-public int getTag() - Temporal data (in our example an Integer value )which is used by algorithms
+-public void setTag(int t) - Allows setting the "tag" value for temporal marking of a node
+-public boolean equals(Object o) - given an object, if its an instance of node_data, checks if it has the same key value as this node
+-public String toString() - return String of Node key and its Info
 Edge
 
 Implements edge_data which This interface represents the set of operations applicable on a directional edge,(contains node_data src & node_data dest) in a (directional) weighted graph.
