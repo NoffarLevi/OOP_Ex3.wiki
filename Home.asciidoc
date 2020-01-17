@@ -1,5 +1,7 @@
 Welcome to the OOPgrapEX3 wiki!
 
+# The Maze Of Waze
+
 This project implements a basic game using  a directional weighted graph. The goal of the game is for the Robots to catch as many Fruits as he can to reach the highest score as possible. There are 24 levels the user can pick from [0-23], each containing its own graph, number of fruit and number of robots.
 Each round you choose how you want to play the game, automatically or manually
 
