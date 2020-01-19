@@ -146,6 +146,9 @@ Implemented Functions:
 
 #### GameAlgo
 
+Represents the automatic playing thread and implements a basic algorithim for the collection of fruits
+Exteneds Thread class
+
 Implemented Functions: 
 
 public GameAlgo(Arena arena) - Constructor, initiates the arena to be played in
@@ -154,6 +157,18 @@ private void initRoads() - Initiates the first roads of the robots.
 public int nextNode(int id) - Algorithm that chooses the next node for the given robot
 
 
+#### ClientRun
 
+This is the main class. This class attaches the arena to GUI while using the server in thread
+Extends Thread class
+
+Implemented Functions:
+
+* public ClientRun() - Constructor that initiate the GUI and arena
+* public void run(): Runs the game in thread
+* private void KMLDialog() - KML dialog for the user to choose
+* private int getMoves(): returns the moves played in current game
+* private double getScore() - Returns the points earned in current game
+* private static void init() - opens window for choosing num_level and mode
 
 
