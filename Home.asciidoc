@@ -171,4 +171,25 @@ Implemented Functions:
 * private double getScore() - Returns the points earned in current game
 * private static void init() - opens window for choosing num_level and mode
 
+#### MyGameGui
+
+Represents a GUI window that draws the game arena. Extends JFrame class and implements MouseListener interface.
+
+Implemented Functions:
+
+* public MyGameGUI(GameArena arena, boolean b): constructor initiate the GUI.
+* private void initGUI(): initiate the game window.
+* private void setTime(Graphics2D g): draws the remaining time of the game.
+* public void paint(Graphics g): Painting arena using buffered image to avoid frame flashing.
+* private void drawGraph(Graphics2D g) - Paints graph's nodes and edges.
+* private void drawFruits(Graphics2D g) - Paints the game's fruits.
+* private void drawRobots(Graphics2D g) - Paints the game's robots.
+* private double scale(double data, double r_min, double r_max, double t_min, double t_max): scale a coordinate by given parameters.
+* public void mouseClicked(MouseEvent e)- Available for manual mode, for choosing which robot to be moved and which node to move to
+
+- The next four functions are used to scaled all the given graph's node points to fit our GUI parameters
+* public double getMinNodeX(graph g) - Given a graph, returns the minimal X coordinate value
+* public double getMinNodeY(graph g) - Given a graph, returns the minimal Y coordinate value
+* public double getMaxNodeX(graph g) - Given a graph, returns the maximum X coordinate value
+* public double getMaxNodeY(graph g) - Given a graph, returns the maximum Y coordinate value
 
