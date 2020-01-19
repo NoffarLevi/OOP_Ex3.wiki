@@ -6,9 +6,9 @@ This project implements a basic game using  a directional weighted graph. The go
 Each round you choose how you want to play the game, automatically or manually
 
 
-dataStructure:
+dataStructure package:
 
-Node
+#### Node
 
 Implements Node_data which This interface represents the set of operations applicable on a node (vertex) in a (directional) weighted graph.
 
@@ -85,6 +85,75 @@ param src - start node param dest - end (target) node
 src--> n1-->n2-->...dest param src - start node param dest - end (target) node
 * public List<node_data> TSP(List targets) - given a List of Integers, computes a relatively short path which visits each node in the targets List. You can visit a node more than once, and there is no need to return to source node - just a simple path going over all nodes in the list.
 
-gui package
+gameClient package:
 
-The MyGameGui class Extends JFrame and implements ActionListener.
+#### Robot
+
+Represents a Robot object, used to move on game graph and eat fruit
+
+Implemented Functions:
+
+* public Robot(String jsonSTR) - Constructor, initiates a Robot from JSON String
+* public void setMoney(double v) - Given a double number, sets this Robots money earnings
+* public double getMoney() - Returns this Robots money earnings
+* public void addMoney(double d) - Given a double number, adds d to Robot's existing earnings
+* public int getID() - Returns this Robot's ID
+* public Point3D getLocation() - Returns this Robot's graph location
+* public double getSpeed() - Returns this Robot's speed
+* public void setSpeed(double v) - Given a double number, sets this Robots speed
+* public int getSrc() - Returns this Robot's node source
+* public void setSrc(int s) - Given an integer id, sets this Robot's node source
+* public void setDest(int d) - Given an integer id, sets this Robot's node destination
+* public int getDest() - Returns this Robot's node destination 
+* public String toString() - Returns this Robot in the form of a String
+
+#### Fruit 
+
+Implemented Functions
+
+Represents a Fruit object, used as Robot 'food'
+
+* public Fruit(String jsonSTR) - Constructor, initiates a Fruit from JSON String
+* public Point3D getLocation() - Returns this Fruits's graph location
+* public Point3D getLocation() - Given a location p, sets this Fruits's graph location
+* public int getType() - Returns this Fruit's type
+* public int getType(int t) - Given an integer, 1 or -1, sets this Fruit's type
+* public double getValue() - Returns this Fruit's value
+* public void setValue(double v) - Given a double number, sets this Fruit's value
+* public edge_data getEdge() - Returns the edge this Fruit lays on
+* public void setEdge(edge_data e) - Given an edge, sets the edge this Fruit lays on
+* public boolean equals(Object f1) -If f1 is an instance of Fruit, checks if this Fruit and f1 have the same location 
+* public String toString() - Returns this Fruit in the form of a String
+
+#### Arena
+
+Represents the 'board game' being used
+
+Implemented Functions:
+
+* public GameArena(): empty constructor.
+* public Arena(int num_level) - initiate the game board of given scenario.(0-23)
+* private void fruitsInit() - Initiate the fruits given from the server.
+* private void robotsInit() - Initiate the robots given from the server.
+* private void getEdge(Fruit f) - Given a Fruit, finds its edge that it lays on
+* private void setPositionRo() - Initiate starting position, near the highest value fruits
+* private void addNodesKML(): adding placemarks on nodes positions.
+* public void refresh() - Refreshes the Fruits and Robots from the server and updates the lists
+* public game_service getGame() - returns the game object.
+* public ArrayList getFruits() - returns arraylist of fruits.
+* public Hashtable<Integer, Robot> getRobots() - Returns hashtable of robots.
+* public graph getGraph() - Returns the graph of this scenario.
+
+#### GameAlgo
+
+Implemented Functions: 
+
+public GameAlgo(Arena arena) - Constructor, initiates the arena to be played in
+public void run() - Thread that moves the robots while game is running
+private void initRoads() - Initiates the first roads of the robots.
+public int nextNode(int id) - Algorithm that chooses the next node for the given robot
+
+
+
+
+
