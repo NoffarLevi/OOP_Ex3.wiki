@@ -149,12 +149,13 @@ Implemented Functions:
 Represents the automatic playing thread and implements a basic algorithim for the collection of fruits
 
 
-Implemented Functions: 
-public AlgoGame(Arena arena) - Constructor, initiates the arena to be played in
-public void moveRobots(game_service g)- Given A GAME, find next position of the robot
-private int nextNode(int id)- Given an ID, algorithm that chooses the next node for the given Robot ID
-private Fruit findNearestFruit(Robot r)- Given a Robot, finds its nearest fruit 
-private void initRoads() - Initiates the first road of each Robot
+Implemented Functions:
+ 
+* public AlgoGame(Arena arena) - Constructor, initiates the arena to be played in
+* public void moveRobots(game_service g)- Given A GAME, find next position of the robot
+* private int nextNode(int id)- Given an ID, algorithm that chooses the next node for the given Robot ID
+* private Fruit findNearestFruit(Robot r)- Given a Robot, finds its nearest fruit 
+* private void initRoads() - Initiates the first road of each Robot
 
 
 #### ClientRun
