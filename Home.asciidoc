@@ -144,19 +144,18 @@ Implemented Functions:
 * public Hashtable<Integer, Robot> getRobots() - Returns hashtable of robots.
 * public graph getGraph() - Returns the graph of this scenario.
 
-#### GameAlgo
+#### AlgoGame
 
 Represents the automatic playing thread and implements a basic algorithim for the collection of fruits
-Exteneds Thread class
 
 
 Implemented Functions: 
-public GameAlgo(Arena arena) - Constructor, initiates the arena to be played in
-public void moveRobots(game_service g)-find next position of the robot
-private int nextNode(int id)- Algorithm that chooses the next node for the given robot
-private Fruit findNearestFruit(Robot r)-finds the nearest fruit of the given Robot
-private void initRoads() - Initiates the first roads of the robots.
-public void run() - Thread that moves the robots while game is running
+public AlgoGame(Arena arena) - Constructor, initiates the arena to be played in
+public void moveRobots(game_service g)- Given A GAME, find next position of the robot
+private int nextNode(int id)- Given an ID, algorithm that chooses the next node for the given Robot ID
+private Fruit findNearestFruit(Robot r)- Given a Robot, finds its nearest fruit 
+private void initRoads() - Initiates the first road of each Robot
+
 
 #### ClientRun
 
@@ -194,9 +193,9 @@ Implemented Functions:
 * public double getMaxNodeX(graph g) - Given a graph, returns the maximum X coordinate value
 * public double getMaxNodeY(graph g) - Given a graph, returns the maximum Y coordinate value
 
-### KMLlog
+#### KMLlog
 
-Represents a a helper to export a KML file from our game.
+Represents a helper to export a KML file from our game.
 
 Implemented Functions:
 
@@ -206,3 +205,15 @@ Implemented Functions:
 * public void end()- closing the file.
 * public void export() - writing to a file.
 * public static KMLlog getInstance(int num_level) - static function that creates a only one object of KML_Logger type
+
+#### MyDataBase
+
+Represents a helper to read data from SQL Data Base
+
+Implemented Functions:
+
+public static void countGamesPlayed(int id)- Given a player ID, counts the number of games the specific player has played with the server. Saves it in the class variable NumOfGames
+public static double[] bestScore(Arena a, int id)- Given a specific game and player ID, find the best score for the current played game. (throws SQLException)
+public int getNumOfGames()- Returns the number of games the player has played with the server
+public static HashMap<Integer, String> AllScores(int id)- Given a player ID, returns all the best scores of each game level that the specific player played
+public static HashMap<Integer, String> AllScoresRanked(int id)- Given a player ID, returns all the best scores of each game level that the specific player played and their ranked according to all the players that have played with the server
