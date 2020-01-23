@@ -212,8 +212,8 @@ Represents a helper to read data from SQL Data Base
 
 Implemented Functions:
 
-public static void countGamesPlayed(int id)- Given a player ID, counts the number of games the specific player has played with the server. Saves it in the class variable NumOfGames
-public static double[] bestScore(Arena a, int id)- Given a specific game and player ID, find the best score for the current played game. (throws SQLException)
-public int getNumOfGames()- Returns the number of games the player has played with the server
-public static HashMap<Integer, String> AllScores(int id)- Given a player ID, returns all the best scores of each game level that the specific player played
-public static HashMap<Integer, String> AllScoresRanked(int id)- Given a player ID, returns all the best scores of each game level that the specific player played and their ranked according to all the players that have played with the server
+* public static void countGamesPlayed(int id)- Given a player ID, counts the number of games the specific player has played * with the server. Saves it in the class variable NumOfGames
+* public static double[] bestScore(Arena a, int id)- Given a specific game and player ID, find the best score for the * current played game. (throws SQLException)
+* public int getNumOfGames()- Returns the number of games the player has played with the server
+* public static HashMap<Integer, String> AllScores(int id)- Given a player ID, returns all the best scores of each game level that the specific player played
+* public static HashMap<Integer, String> AllScoresRanked(int id)- Given a player ID, returns all the best scores of each game level that the specific player played and their ranked according to all the players that have played with the server
