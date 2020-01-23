@@ -149,13 +149,14 @@ Implemented Functions:
 Represents the automatic playing thread and implements a basic algorithim for the collection of fruits
 Exteneds Thread class
 
+
 Implemented Functions: 
-
 public GameAlgo(Arena arena) - Constructor, initiates the arena to be played in
-public void run() - Thread that moves the robots while game is running
+public void moveRobots(game_service g)-find next position of the robot
+private int nextNode(int id)- Algorithm that chooses the next node for the given robot
+private Fruit findNearestFruit(Robot r)-finds the nearest fruit of the given Robot
 private void initRoads() - Initiates the first roads of the robots.
-public int nextNode(int id) - Algorithm that chooses the next node for the given robot
-
+public void run() - Thread that moves the robots while game is running
 
 #### ClientRun
 
